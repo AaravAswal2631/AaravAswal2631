@@ -1,0 +1,27 @@
+{
+  "username": "AaravAswal2631",
+  "initials": "AA",
+  "name": "Aarav",
+  "role": "B.Tech CSE (AI/ML) student at SRM IST",
+  "location": "Kattankulathur, India",
+  "about": [
+    { "text": "publish a Hindi + English fake news detector", "when": "Dec 2026" },
+    { "text": "publish a crop yield advisor for Indian districts", "when": "Dec 2026" },
+    { "text": "practise data structures and algorithms", "when": "ongoing" },
+    { "text": "build a weather app and a to-do list for the web", "when": "earlier" },
+    { "text": "init: Computer Science (AI/ML), SRM IST", "when": "start" }
+  ],
+  "stack": ["Python", "Java", "JavaScript", "HTML", "CSS", "PyTorch", "Hugging Face", "scikit-learn",
+            "pandas", "NumPy", "FastAPI", "Docker", "Chart.js", "pytest", "Git", "GitHub Actions"],
+  "projects": [
+    { "repo": "fake-news-detector-hindi-english", "title": "fake-news-detector", "text": "Checks whether Hindi or English text resembles known misinformation.", "language": "Python", "color": "#3572A5", "tags": ["MuRIL", "XLM-R", "FastAPI"] },
+    { "repo": "crop-yield-advisor", "title": "crop-yield-advisor", "text": "Predicts crop yield for Indian districts and charts past years.", "language": "Python", "color": "#3572A5", "tags": ["scikit-learn", "FastAPI", "Docker"] },
+    { "repo": "weather", "title": "weather", "text": "Shows the current weather for any city you search.", "language": "JavaScript", "color": "#f1e05a", "tags": ["OpenWeatherMap", "CSS"] },
+    { "repo": "todo", "title": "todo", "text": "A simple to-do list that runs in the browser.", "language": "HTML", "color": "#e34c26", "tags": ["HTML"] }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/AaravAswal2631" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/aarav-aswal-255506327" }
+  ],
+  "showFifaCard": false
+}
