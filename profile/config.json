@@ -1,19 +1,23 @@
 {
   "username": "AaravAswal2631",
-  "name": "Aarav",
   "initials": "AA",
-  "tagline": "B.Tech CSE (AI/ML) · SRM IST, Kattankulathur",
+  "name": "Aarav",
+  "role": "B.Tech CSE (AI/ML) student at SRM IST",
+  "location": "Kattankulathur, India",
   "about": [
-    "study Computer Science (AI/ML) at SRM IST",
-    "build with Python, Java and frontend tools",
-    "practise data structures and algorithms"
+    { "text": "publish a Hindi + English fake news detector", "when": "Dec 2026" },
+    { "text": "publish a crop yield advisor for Indian districts", "when": "Dec 2026" },
+    { "text": "practise data structures and algorithms", "when": "ongoing" },
+    { "text": "build a weather app and a to-do list for the web", "when": "earlier" },
+    { "text": "init: Computer Science (AI/ML), SRM IST", "when": "start" }
   ],
-  "stack": ["Python", "Java", "DSA", "HTML", "JavaScript", "scikit-learn", "FastAPI"],
+  "stack": ["Python", "Java", "JavaScript", "HTML", "CSS", "PyTorch", "Hugging Face", "scikit-learn",
+            "pandas", "NumPy", "FastAPI", "Docker", "Chart.js", "pytest", "Git", "GitHub Actions"],
   "projects": [
-    { "repo": "crop-yield-advisor", "title": "Crop Yield Advisor", "lines": ["Predicts crop yield for Indian districts", "scikit-learn · FastAPI · Chart.js"] },
-    { "repo": "fake-news-detector-hindi-english", "title": "Fake News Detector", "lines": ["Hindi + English misinformation check", "MuRIL · XLM-R · web interface"] },
-    { "repo": "weather", "title": "Weather App", "lines": ["Current weather for any city", "HTML · CSS · JavaScript"] },
-    { "repo": "todo", "title": "To-Do List", "lines": ["A simple task list in the browser", "HTML"] }
+    { "repo": "fake-news-detector-hindi-english", "title": "fake-news-detector", "text": "Checks whether Hindi or English text resembles known misinformation.", "language": "Python", "color": "#3572A5", "tags": ["MuRIL", "XLM-R", "FastAPI"] },
+    { "repo": "crop-yield-advisor", "title": "crop-yield-advisor", "text": "Predicts crop yield for Indian districts and charts past years.", "language": "Python", "color": "#3572A5", "tags": ["scikit-learn", "FastAPI", "Docker"] },
+    { "repo": "weather", "title": "weather", "text": "Shows the current weather for any city you search.", "language": "JavaScript", "color": "#f1e05a", "tags": ["OpenWeatherMap", "CSS"] },
+    { "repo": "todo", "title": "todo", "text": "A simple to-do list that runs in the browser.", "language": "HTML", "color": "#e34c26", "tags": ["HTML"] }
   ],
   "links": [
     { "label": "GitHub", "url": "https://github.com/AaravAswal2631" },
