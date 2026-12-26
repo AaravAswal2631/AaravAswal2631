@@ -1,0 +1,23 @@
+{
+  "username": "AaravAswal2631",
+  "name": "Aarav",
+  "initials": "AA",
+  "tagline": "B.Tech CSE (AI/ML) · SRM IST, Kattankulathur",
+  "about": [
+    "study Computer Science (AI/ML) at SRM IST",
+    "build with Python, Java and frontend tools",
+    "practise data structures and algorithms"
+  ],
+  "stack": ["Python", "Java", "DSA", "HTML", "JavaScript", "scikit-learn", "FastAPI"],
+  "projects": [
+    { "repo": "crop-yield-advisor", "title": "Crop Yield Advisor", "lines": ["Predicts crop yield for Indian districts", "scikit-learn · FastAPI · Chart.js"] },
+    { "repo": "fake-news-detector-hindi-english", "title": "Fake News Detector", "lines": ["Hindi + English misinformation check", "MuRIL · XLM-R · web interface"] },
+    { "repo": "weather", "title": "Weather App", "lines": ["Current weather for any city", "HTML · CSS · JavaScript"] },
+    { "repo": "todo", "title": "To-Do List", "lines": ["A simple task list in the browser", "HTML"] }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/AaravAswal2631" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/aarav-aswal-255506327" }
+  ],
+  "showFifaCard": false
+}
